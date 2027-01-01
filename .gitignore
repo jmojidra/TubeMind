@@ -8,3 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Local RAG FAISS cache
+.rag_cache/
+
+# Frontend build & deps
+frontend/node_modules/
+frontend/dist/

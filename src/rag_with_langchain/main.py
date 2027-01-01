@@ -78,7 +78,7 @@ parallel_chain = RunnableParallel({
     'question': RunnablePassthrough()
 })
 
-parallel_chain.invoke('who is Demis')
+# parallel_chain.invoke('who is Demis')
 parser = StrOutputParser()
 
 main_chain = parallel_chain | prompt | llm | parser
