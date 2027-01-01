@@ -1,4 +1,4 @@
-# TranscriptLab — Local YouTube RAG
+# TubeMind — Local YouTube RAG
 
 Chat with YouTube video transcripts fully locally using **LangChain**, **FAISS**, **Ollama**, **FastAPI**, and **React (Vite)**. No external LLM API keys required.
 
